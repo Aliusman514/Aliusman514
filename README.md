@@ -47,15 +47,17 @@ Focused on building fast, clean, and scalable web experiences.
 <br/>
 
 ```yaml
-name: Ali Usman
-role: Full-Stack Developer
-location: Kotla Gujrat, Pakistan
-current_focus: Web + AI Agents + Automation
-building:
-  - Eye Guard for Drivers (Python + MediaPipe)
-  - Air Volume (Hand Gesture Volume Control)
-  - fbhpk.com & zopaspk.com (E-commerce)
-contact: 0327-5287108
+  Name: "Ali Usman"
+  Role: "Full-Stack Developer"
+  Location: "Kotla Gujrat, Pakistan"
+  Focus: "Web + AI Agents + Automation"
+  'Pakistan'🇵🇰
+  building:
+  - "Eye Guard for Drivers (Python + MediaPipe)"
+  - "Air Volume (Hand Gesture Volume Control)"
+  - "fbhpk.com & zopaspk.com (E-commerce)"
+
+  Contact: "+92 327-5287108"
 ```
 
 <br/>
@@ -92,24 +94,24 @@ contact: 0327-5287108
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <h3>Fashion Hub</h3>
+      <h3>Clothing Site</h3>
       <p>Full-stack E-commerce</p>
       <a href="https://fbhpk.com"><img src="https://img.shields.io/badge/Visit-38BDF8?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <h3>Zopas</h3>
+      <h3>Electronic Site </h3>
       <p>Full-stack E-commerce</p>
       <a href="https://zopaspk.com"><img src="https://img.shields.io/badge/Visit-10B981?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <h3>Hayaml Parlor</h3>
+      <h3>Saloon Site</h3>
       <p>Beauty Salon</p>
       <a href="https://hayaml-parlor.netlify.app"><img src="https://img.shields.io/badge/Visit-F59E0B?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <h3>Men Clothing</h3>
+      <h3>Men Clothing Site </h3>
       <p>Fashion Store</p>
       <a href="https://demo-pks.netlify.app"><img src="https://img.shields.io/badge/Visit-8B5CF6?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
@@ -126,12 +128,12 @@ contact: 0327-5287108
   </tr>
   <tr>
     <td align="center" width="33%">
-      <h3>Ali Sofa</h3>
-      <p>Furniture Website</p>
+      <h3>Furniture Site </h3>
+      <p>Furniture</p>
       <a href="https://ali-sofa.netlify.app"><img src="https://img.shields.io/badge/Visit-38BDF8?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <h3>NH Trust</h3>
+      <h3>Trust Site </h3>
       <p>Trust / NGO Website</p>
       <a href="https://nh-trust.netlify.app"><img src="https://img.shields.io/badge/Visit-F59E0B?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
