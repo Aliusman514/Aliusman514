@@ -58,16 +58,6 @@ contact: 0327-5287108
 
 <br/>
 
-- I build complete projects from idea to deployment.
-- I specialize in modern frameworks including Vue, React, Next.js, Nuxt.js, Laravel, and Python.
-- I design and deploy AI agents for websites for customer support, shopping assistance, and order tracking.
-- I focus on clean architecture, performance, and scalable solutions.
-- I also provide post-launch support and management services.
-
-</details>
-
----
-
 <div align="center">
 
 ### Tech Arsenal
@@ -301,3 +291,5 @@ contact: 0327-5287108
 </a>
 
 </div>
+
+</details>
