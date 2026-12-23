@@ -53,6 +53,8 @@ building:
 contact: 0327-5287108
 ```
 
+---
+
 <div align="center">
 
 ### Tech Arsenal
@@ -197,7 +199,7 @@ contact: 0327-5287108
 - Customer support: instantly answer FAQs 24/7
 - Shopping assistant: guide customers to the right product
 - Product info: answer questions about sizing, stock, delivery
-- Order help: track orders, answer order-related questions
+- Order help: track orders and answer order-related questions
 - Smart recommendations: suggest products based on needs
 
 <div align="center">
