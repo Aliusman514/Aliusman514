@@ -171,13 +171,44 @@ contact: 0327-5287108
 
 ### AI Agents for Websites
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Smart+Automation+for+Your+Business;24%2F7+Customer+Support;Intelligent+Shopping+Assistant;Real-Time+Order+Tracking" alt="AI Agents Typing" />
+
 </div>
 
-- Customer Support: Instant FAQ responses 24/7
-- Shopping Assistant: Product guidance
-- Product Info: Sizing, stock, and delivery
-- Order Help: Tracking and order queries
-- Smart Recommendations: Based on customer needs
+<br/>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <b>Customer Support</b><br/>
+      Instantly answer FAQs 24/7 without delay.
+    </td>
+    <td width="50%" valign="top">
+      <b>Shopping Assistant</b><br/>
+      Guide customers to the right product.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Product Information</b><br/>
+      Answer questions about sizing, stock, and delivery.
+    </td>
+    <td width="50%" valign="top">
+      <b>Order Help</b><br/>
+      Track orders and handle order-related queries.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Smart Recommendations</b><br/>
+      Suggest products based on customer needs.
+    </td>
+    <td width="50%" valign="top">
+      <b>Automation</b><br/>
+      Reduce manual work and improve response time.
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="tel:+923275287108"><img src="https://img.shields.io/badge/Want%20an%20AI%20Agent%3F%20Contact%20Me-0327--5287108-EA4335?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
@@ -189,17 +220,54 @@ contact: 0327-5287108
 
 ### What I Offer
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Full+Project+Management;Clean+%26+Scalable+Code;On-Time+Delivery;Budget-Friendly+Solutions;SEO+%26+Meta+Ads;Post-Launch+Support" alt="Services Typing" />
+
 </div>
 
-| Service |
-| :--- |
-| Full project management from start to finish |
-| Regular communication and progress updates |
-| Clean, optimized, and scalable code |
-| On-time delivery in 4 to 5 days |
-| Budget-friendly, high-quality solutions |
-| E-commerce, SEO, and Meta Ads |
-| Post-launch management and support |
+<br/>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <b>Full Project Management</b><br/>
+      From start to finish, handled professionally.
+    </td>
+    <td width="50%" valign="top">
+      <b>Regular Updates</b><br/>
+      Clear communication and progress updates.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Clean Code</b><br/>
+      Optimized, scalable, and maintainable code.
+    </td>
+    <td width="50%" valign="top">
+      <b>On-Time Delivery</b><br/>
+      Complete project in 4 to 5 days.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Budget-Friendly</b><br/>
+      High-quality solutions at flexible pricing.
+    </td>
+    <td width="50%" valign="top">
+      <b>E-commerce & SEO</b><br/>
+      E-commerce setup, SEO, and Meta Ads.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Post-Launch Support</b><br/>
+      Management and maintenance after delivery.
+    </td>
+    <td width="50%" valign="top">
+      <b>AI Integration</b><br/>
+      Smart AI agents for your website.
+    </td>
+  </tr>
+</table>
 
 ---
 
