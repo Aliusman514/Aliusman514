@@ -53,6 +53,19 @@ building:
 contact: 0327-5287108
 ```
 
+<details>
+<summary><b>See More</b></summary>
+
+<br/>
+
+- I build complete projects from idea to deployment.
+- I specialize in modern frameworks including Vue, React, Next.js, Nuxt.js, Laravel, and Python.
+- I design and deploy AI agents for websites for customer support, shopping assistance, and order tracking.
+- I focus on clean architecture, performance, and scalable solutions.
+- I also provide post-launch support and management services.
+
+</details>
+
 ---
 
 <div align="center">
@@ -72,88 +85,52 @@ contact: 0327-5287108
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <a href="https://fbhpk.com">
-        <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6&height=60&text=FASHION%20HUB&fontSize=18&fontColor=fff" />
-      </a>
-      <br/>
-      <sub><b>Full-stack E-commerce</b></sub>
-      <br/>
+      <h3>Fashion Hub</h3>
+      <p>Full-stack E-commerce</p>
       <a href="https://fbhpk.com"><img src="https://img.shields.io/badge/Visit-38BDF8?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <a href="https://zopaspk.com">
-        <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11&height=60&text=ZOPAS&fontSize=18&fontColor=fff" />
-      </a>
-      <br/>
-      <sub><b>Full-stack E-commerce</b></sub>
-      <br/>
+      <h3>Zopas</h3>
+      <p>Full-stack E-commerce</p>
       <a href="https://zopaspk.com"><img src="https://img.shields.io/badge/Visit-10B981?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <a href="https://hayaml-parlor.netlify.app">
-        <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=20&height=60&text=HAYAML%20PARLOR&fontSize=18&fontColor=fff" />
-      </a>
-      <br/>
-      <sub><b>Beauty Salon (Demo)</b></sub>
-      <br/>
+      <h3>Hayaml Parlor</h3>
+      <p>Beauty Salon (Demo)</p>
       <a href="https://hayaml-parlor.netlify.app"><img src="https://img.shields.io/badge/Visit-F59E0B?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <a href="https://demo-pks.netlify.app">
-        <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6&height=60&text=MEN%20CLOTHING&fontSize=18&fontColor=fff" />
-      </a>
-      <br/>
-      <sub><b>Men Clothing (Demo)</b></sub>
-      <br/>
+      <h3>Men Clothing</h3>
+      <p>Fashion Store (Demo)</p>
       <a href="https://demo-pks.netlify.app"><img src="https://img.shields.io/badge/Visit-8B5CF6?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <a href="https://www.coalandco.pk">
-        <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11&height=60&text=COAL%20%26%20CO&fontSize=18&fontColor=fff" />
-      </a>
-      <br/>
-      <sub><b>Fast Food Website</b></sub>
-      <br/>
+      <h3>Coal & Co</h3>
+      <p>Fast Food Website</p>
       <a href="https://www.coalandco.pk"><img src="https://img.shields.io/badge/Visit-EA4335?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <a href="https://helix-pro.netlify.app">
-        <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=20&height=60&text=HELIX%20PRO&fontSize=18&fontColor=fff" />
-      </a>
-      <br/>
-      <sub><b>Gaming Website</b></sub>
-      <br/>
+      <h3>Helix Pro</h3>
+      <p>Gaming Website</p>
       <a href="https://helix-pro.netlify.app"><img src="https://img.shields.io/badge/Visit-10B981?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <a href="https://ali-sofa.netlify.app">
-        <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6&height=60&text=ALI%20SOFA&fontSize=18&fontColor=fff" />
-      </a>
-      <br/>
-      <sub><b>Furniture Website</b></sub>
-      <br/>
+      <h3>Ali Sofa</h3>
+      <p>Furniture Website</p>
       <a href="https://ali-sofa.netlify.app"><img src="https://img.shields.io/badge/Visit-38BDF8?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <a href="https://nh-trust.netlify.app">
-        <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11&height=60&text=NH%20TRUST&fontSize=18&fontColor=fff" />
-      </a>
-      <br/>
-      <sub><b>Trust / NGO Website</b></sub>
-      <br/>
+      <h3>NH Trust</h3>
+      <p>Trust / NGO Website</p>
       <a href="https://nh-trust.netlify.app"><img src="https://img.shields.io/badge/Visit-F59E0B?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <a href="https://ali-com.netlify.app">
-        <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=20&height=60&text=MY%20PORTFOLIO&fontSize=18&fontColor=fff" />
-      </a>
-      <br/>
-      <sub><b>Personal Portfolio</b></sub>
-      <br/>
+      <h3>Portfolio</h3>
+      <p>Personal Website</p>
       <a href="https://ali-com.netlify.app"><img src="https://img.shields.io/badge/Visit-8B5CF6?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
   </tr>
@@ -196,17 +173,15 @@ contact: 0327-5287108
 
 </div>
 
-- Customer support: instantly answer FAQs 24/7
-- Shopping assistant: guide customers to the right product
-- Product info: answer questions about sizing, stock, delivery
-- Order help: track orders and answer order-related questions
-- Smart recommendations: suggest products based on needs
+- Customer Support: Instant FAQ responses 24/7
+- Shopping Assistant: Product guidance
+- Product Info: Sizing, stock, and delivery
+- Order Help: Tracking and order queries
+- Smart Recommendations: Based on customer needs
 
-<div align="center">
-<a href="tel:+923275287108">
-  <img src="https://img.shields.io/badge/Want%20an%20AI%20Agent%3F%20Contact%20Me-0327--5287108-EA4335?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
-</div>
+<p align="center">
+  <a href="tel:+923275287108"><img src="https://img.shields.io/badge/Want%20an%20AI%20Agent%3F%20Contact%20Me-0327--5287108-EA4335?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+</p>
 
 ---
 
@@ -218,13 +193,13 @@ contact: 0327-5287108
 
 | Service |
 | :--- |
-| Full project management (start to finish) |
-| Regular communication & updates |
+| Full project management from start to finish |
+| Regular communication and progress updates |
 | Clean, optimized, and scalable code |
-| Timely delivery — complete project in 4-5 days |
-| Quick & budget-friendly solutions |
-| E-commerce + SEO + Meta Ads |
-| Management & post-launch support |
+| On-time delivery in 4 to 5 days |
+| Budget-friendly, high-quality solutions |
+| E-commerce, SEO, and Meta Ads |
+| Post-launch management and support |
 
 ---
 
