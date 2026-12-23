@@ -39,7 +39,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2200&pause=700&color=38BDF8&center=true&vCenter=true&width=500&lines=About+Me;Who+Am+I%3F;What+Do+I+Build%3F;Let's+Find+Out" alt="About Me Typing" />
 
-</div>
+<br/><br/>
+
+<b>Ali Usman</b> — Full-Stack Developer from Kotla Gujrat, Pakistan.
+Focused on building fast, clean, and scalable web experiences.
+
+<br/>
 
 ```yaml
 name: Ali Usman
@@ -53,7 +58,7 @@ building:
 contact: 0327-5287108
 ```
 
-<div align="center">
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1800&pause=500&color=F59E0B&center=true&vCenter=true&width=600&lines=Curious+to+know+more%3F;Click+the+button+below;Explore+my+tech+stack+%26+projects" alt="See More Typing" />
 
@@ -66,17 +71,23 @@ contact: 0327-5287108
 
 <div align="center">
 
-### Tech Arsenal
-
-<img src="https://skillicons.dev/icons?i=vue,react,nextjs,nuxtjs,html,css,js,ts,bootstrap,tailwind,php,laravel,nodejs,mysql,python,flutter,shopify,wordpress,git,docker,vscode,postman,figma,firebase,aws&perline=9" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=700&color=38BDF8&center=true&vCenter=true&width=500&lines=Tech+Arsenal" alt="Tech Arsenal Typing" />
 
 </div>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vue,react,nextjs,nuxtjs,html,css,js,ts,bootstrap,tailwind,php,laravel,nodejs,mysql,python,flutter,shopify,wordpress,git,docker,vscode,postman,figma,firebase,aws&perline=9" />
+</p>
 
 ---
 
 <div align="center">
 
-### Live Projects
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=700&color=38BDF8&center=true&vCenter=true&width=500&lines=Live+Projects;Built+with+care;Deployed+for+real+users" alt="Live Projects Typing" />
+
+</div>
+
+<br/>
 
 <table align="center">
   <tr>
@@ -92,18 +103,18 @@ contact: 0327-5287108
     </td>
     <td align="center" width="33%">
       <h3>Hayaml Parlor</h3>
-      <p>Beauty Salon (Demo)</p>
+      <p>Beauty Salon</p>
       <a href="https://hayaml-parlor.netlify.app"><img src="https://img.shields.io/badge/Visit-F59E0B?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
       <h3>Men Clothing</h3>
-      <p>Fashion Store (Demo)</p>
+      <p>Fashion Store</p>
       <a href="https://demo-pks.netlify.app"><img src="https://img.shields.io/badge/Visit-8B5CF6?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <h3>Coal & Co</h3>
+      <h3>Coal &amp; Co</h3>
       <p>Fast Food Website</p>
       <a href="https://www.coalandco.pk"><img src="https://img.shields.io/badge/Visit-EA4335?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
@@ -132,13 +143,15 @@ contact: 0327-5287108
   </tr>
 </table>
 
-</div>
-
 ---
 
 <div align="center">
 
-### Python Projects (GitHub)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=700&color=38BDF8&center=true&vCenter=true&width=500&lines=Python+Projects;Built+with+Python;Powered+by+AI" alt="Python Projects Typing" />
+
+</div>
+
+<br/>
 
 <table align="center">
   <tr>
@@ -151,7 +164,7 @@ contact: 0327-5287108
     </td>
     <td align="center" width="50%">
       <h3>Eye Guard for Drivers</h3>
-      <p>Real-time drowsiness detection with loud alarm & eye close history</p>
+      <p>Real-time drowsiness detection with loud alarm &amp; eye close history</p>
       <a href="https://github.com/Aliusman514/eye-guard-driver">
         <img src="https://img.shields.io/badge/View%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
       </a>
@@ -159,52 +172,22 @@ contact: 0327-5287108
   </tr>
 </table>
 
-</div>
-
 ---
 
 <div align="center">
 
-### AI Agents for Websites
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Smart+Automation+for+Your+Business;24%2F7+Customer+Support;Intelligent+Shopping+Assistant;Real-Time+Order+Tracking" alt="AI Agents Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=700&color=38BDF8&center=true&vCenter=true&width=600&lines=AI+Agents+for+Websites;Smart+Automation+for+Your+Business;24%2F7+Customer+Support;Intelligent+Shopping+Assistant;Real-Time+Order+Tracking" alt="AI Agents Typing" />
 
 </div>
 
 <br/>
 
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <b>Customer Support</b><br/>
-      Instantly answer FAQs 24/7 without delay.
-    </td>
-    <td width="50%" valign="top">
-      <b>Shopping Assistant</b><br/>
-      Guide customers to the right product.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Product Information</b><br/>
-      Answer questions about sizing, stock, and delivery.
-    </td>
-    <td width="50%" valign="top">
-      <b>Order Help</b><br/>
-      Track orders and handle order-related queries.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Smart Recommendations</b><br/>
-      Suggest products based on customer needs.
-    </td>
-    <td width="50%" valign="top">
-      <b>Automation</b><br/>
-      Reduce manual work and improve response time.
-    </td>
-  </tr>
-</table>
+- <b>Customer Support</b> — Instantly answer FAQs 24/7 without delay.
+- <b>Shopping Assistant</b> — Guide customers to the right product.
+- <b>Product Information</b> — Answer questions about sizing, stock, and delivery.
+- <b>Order Help</b> — Track orders and handle order-related queries.
+- <b>Smart Recommendations</b> — Suggest products based on customer needs.
+- <b>Automation</b> — Reduce manual work and improve response time.
 
 <p align="center">
   <a href="tel:+923275287108"><img src="https://img.shields.io/badge/Want%20an%20AI%20Agent%3F%20Contact%20Me-0327--5287108-EA4335?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
@@ -214,62 +197,32 @@ contact: 0327-5287108
 
 <div align="center">
 
-### What I Offer
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Full+Project+Management;Clean+%26+Scalable+Code;On-Time+Delivery;Budget-Friendly+Solutions;SEO+%26+Meta+Ads;Post-Launch+Support" alt="Services Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=700&color=38BDF8&center=true&vCenter=true&width=600&lines=What+I+Offer;Full+Project+Management;Clean+%26+Scalable+Code;On-Time+Delivery;Budget-Friendly+Solutions;SEO+%26+Meta+Ads;Post-Launch+Support" alt="Services Typing" />
 
 </div>
 
 <br/>
 
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <b>Full Project Management</b><br/>
-      From start to finish, handled professionally.
-    </td>
-    <td width="50%" valign="top">
-      <b>Regular Updates</b><br/>
-      Clear communication and progress updates.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Clean Code</b><br/>
-      Optimized, scalable, and maintainable code.
-    </td>
-    <td width="50%" valign="top">
-      <b>On-Time Delivery</b><br/>
-      Complete project in 4 to 5 days.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Budget-Friendly</b><br/>
-      High-quality solutions at flexible pricing.
-    </td>
-    <td width="50%" valign="top">
-      <b>E-commerce & SEO</b><br/>
-      E-commerce setup, SEO, and Meta Ads.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Post-Launch Support</b><br/>
-      Management and maintenance after delivery.
-    </td>
-    <td width="50%" valign="top">
-      <b>AI Integration</b><br/>
-      Smart AI agents for your website.
-    </td>
-  </tr>
-</table>
+- <b>Full Project Management</b> — From start to finish, handled professionally.
+- <b>Regular Updates</b> — Clear communication and progress updates.
+- <b>Clean Code</b> — Optimized, scalable, and maintainable code.
+- <b>On-Time Delivery</b> — Complete project in 4 to 5 days.
+- <b>Budget-Friendly</b> — High-quality solutions at flexible pricing.
+- <b>E-commerce &amp; SEO</b> — E-commerce setup, SEO, and Meta Ads.
+- <b>Post-Launch Support</b> — Management and maintenance after delivery.
+- <b>AI Integration</b> — Smart AI agents for your website.
 
 ---
 
 <div align="center">
 
-### GitHub Stats
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=700&color=38BDF8&center=true&vCenter=true&width=500&lines=GitHub+Stats;Consistency+is+key;Keep+shipping" alt="GitHub Stats Typing" />
+
+</div>
+
+<br/>
+
+<div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Aliusman514&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&border_radius=12" height="165" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aliusman514&theme=tokyonight&hide_border=true&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=fff&dates=64748b" height="165" />
@@ -284,7 +237,13 @@ contact: 0327-5287108
 
 <div align="center">
 
-### Let's Connect
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=700&color=38BDF8&center=true&vCenter=true&width=500&lines=Let's+Connect;Let's+build+something+amazing" alt="Connect Typing" />
+
+</div>
+
+<br/>
+
+<div align="center">
 
 <a href="tel:+923275287108">
   <img src="https://img.shields.io/badge/0327--5287108-EA4335?style=for-the-badge&logo=whatsapp&logoColor=white" />
