@@ -37,7 +37,7 @@
 
 <div align="center">
 
-### About Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2200&pause=700&color=38BDF8&center=true&vCenter=true&width=500&lines=About+Me;Who+Am+I%3F;What+Do+I+Build%3F;Let's+Find+Out" alt="About Me Typing" />
 
 </div>
 
@@ -53,8 +53,14 @@ building:
 contact: 0327-5287108
 ```
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1800&pause=500&color=F59E0B&center=true&vCenter=true&width=600&lines=Curious+to+know+more%3F;Click+the+button+below;Explore+my+tech+stack+%26+projects" alt="See More Typing" />
+
+</div>
+
 <details>
-<summary><b>See More</b></summary>
+<summary align="center"><b>Click Here to Explore More</b></summary>
 
 <br/>
 
