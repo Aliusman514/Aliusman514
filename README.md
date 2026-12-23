@@ -41,23 +41,23 @@
 
 <br/><br/>
 
-<b>Ali Usman</b> — Full-Stack Developer from Kotla Gujrat, Pakistan.
+<b>Ali Usman</b> — Full-Stack Developer from Kotla Gujrat, Pakistan.  
 Focused on building fast, clean, and scalable web experiences.
 
 <br/>
 
 ```yaml
-  Name: "Ali Usman"
-  Role: "Full-Stack Developer"
-  Location: "Kotla Gujrat, Pakistan"
-  Focus: "Web + AI Agents + Automation"
-  'Pakistan'🇵🇰
-  building:
+Name: "Ali Usman"
+Role: "Full-Stack Developer"
+Location: "Kotla Gujrat, Pakistan"
+Focus: "Web + AI Agents + Automation"
+
+building:
   - "Eye Guard for Drivers (Python + MediaPipe)"
   - "Air Volume (Hand Gesture Volume Control)"
   - "fbhpk.com & zopaspk.com (E-commerce)"
 
-  Contact: "+92 327-5287108"
+Contact: "+92 327-5287108"
 ```
 
 <br/>
@@ -70,6 +70,27 @@ Focused on building fast, clean, and scalable web experiences.
 <summary align="center"><b>Click Here to Explore More</b></summary>
 
 <br/>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2200&pause=700&color=38BDF8&center=true&vCenter=true&width=600&lines=My+Mentor+%26+Brother;The+One+Who+Taught+Me+Everything;Respect+%26+Gratitude" alt="Mentor Typing" />
+
+<br/><br/>
+
+<b>Ahsan Shabbir</b>
+
+The person who introduced me to the world of code and shaped me into the developer I am today.  
+From my very first line of code to full-stack development, every skill I have is because of his guidance, patience, and belief in me. He is not just my brother — he is my mentor, my teacher, and my biggest inspiration.
+
+<br/>
+
+<a href="https://github.com/Ahsanshabbir">
+  <img src="https://img.shields.io/badge/GitHub-Ahsanshabbir-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
 
 <div align="center">
 
@@ -99,7 +120,7 @@ Focused on building fast, clean, and scalable web experiences.
       <a href="https://fbhpk.com"><img src="https://img.shields.io/badge/Visit-38BDF8?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <h3>Electronic Site </h3>
+      <h3>Electronic Site</h3>
       <p>Full-stack E-commerce</p>
       <a href="https://zopaspk.com"><img src="https://img.shields.io/badge/Visit-10B981?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
@@ -111,7 +132,7 @@ Focused on building fast, clean, and scalable web experiences.
   </tr>
   <tr>
     <td align="center" width="33%">
-      <h3>Men Clothing Site </h3>
+      <h3>Men Clothing Site</h3>
       <p>Fashion Store</p>
       <a href="https://demo-pks.netlify.app"><img src="https://img.shields.io/badge/Visit-8B5CF6?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
@@ -128,12 +149,12 @@ Focused on building fast, clean, and scalable web experiences.
   </tr>
   <tr>
     <td align="center" width="33%">
-      <h3>Furniture Site </h3>
+      <h3>Furniture Site</h3>
       <p>Furniture</p>
       <a href="https://ali-sofa.netlify.app"><img src="https://img.shields.io/badge/Visit-38BDF8?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
     <td align="center" width="33%">
-      <h3>Trust Site </h3>
+      <h3>Trust Site</h3>
       <p>Trust / NGO Website</p>
       <a href="https://nh-trust.netlify.app"><img src="https://img.shields.io/badge/Visit-F59E0B?style=flat-square&logo=google-chrome&logoColor=white" /></a>
     </td>
